@@ -1,0 +1,6 @@
+# dsh-agent-voice bundle patch: register the host row that gives the agent a
+# voice — a `dsh_agent_voice` tool, a lightweight local TTS worker (Piper +
+# XTTS v2), and the Agent Voice settings + live audio playback.
+- insert:
+    - id: agent-voice
+      name: 'dsh-agent-voice'
